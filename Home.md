@@ -1,1 +1,1 @@
-Welcome to the Coollab wiki!
+Welcome to the Coollab wiki! Contributions welcome!
